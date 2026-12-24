@@ -1,0 +1,151 @@
+﻿namespace QLVanDongVien
+{
+    partial class FrmVDV
+    {
+        private System.ComponentModel.IContainer components = null;
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && components != null) components.Dispose();
+            base.Dispose(disposing);
+        }
+
+        private void InitializeComponent()
+        {
+            this.lblTieuDe = new System.Windows.Forms.Label();
+            this.grpTT = new System.Windows.Forms.GroupBox();
+            this.lblMa = new System.Windows.Forms.Label();
+            this.txtMa = new System.Windows.Forms.TextBox();
+            this.lblTen = new System.Windows.Forms.Label();
+            this.txtTen = new System.Windows.Forms.TextBox();
+            this.lblGT = new System.Windows.Forms.Label();
+            this.radNam = new System.Windows.Forms.RadioButton();
+            this.radNu = new System.Windows.Forms.RadioButton();
+            this.lblQG = new System.Windows.Forms.Label();
+            this.cboQG = new System.Windows.Forms.ComboBox();
+            this.btnCapNhat = new System.Windows.Forms.Button();
+            this.btnXoa = new System.Windows.Forms.Button();
+            this.dgvVDV = new System.Windows.Forms.DataGridView();
+            this.SuspendLayout();
+            this.lblTieuDe.Name = "lblTieuDe";
+            this.lblTieuDe.Location = new System.Drawing.Point(280, 12);
+            this.lblTieuDe.Size = new System.Drawing.Size(300, 30);
+            this.lblTieuDe.TabIndex = 0;
+            this.lblTieuDe.Text = "Danh Sách Vận Động Viên";
+            this.lblTieuDe.AutoSize = true;
+            this.lblTieuDe.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F);
+            this.lblTieuDe.ForeColor = System.Drawing.Color.Red;
+            this.grpTT.Name = "grpTT";
+            this.grpTT.Location = new System.Drawing.Point(12, 55);
+            this.grpTT.Size = new System.Drawing.Size(290, 290);
+            this.grpTT.TabIndex = 1;
+            this.grpTT.Text = "Thông tin";
+            this.lblMa.Name = "lblMa";
+            this.lblMa.Location = new System.Drawing.Point(12, 33);
+            this.lblMa.Size = new System.Drawing.Size(95, 20);
+            this.lblMa.TabIndex = 2;
+            this.lblMa.Text = "Mã VĐV";
+            this.txtMa.Name = "txtMa";
+            this.txtMa.Location = new System.Drawing.Point(110, 30);
+            this.txtMa.Size = new System.Drawing.Size(165, 20);
+            this.txtMa.TabIndex = 3;
+            this.txtMa.MaxLength = 10;
+            this.lblTen.Name = "lblTen";
+            this.lblTen.Location = new System.Drawing.Point(12, 73);
+            this.lblTen.Size = new System.Drawing.Size(95, 20);
+            this.lblTen.TabIndex = 4;
+            this.lblTen.Text = "Tên VĐV";
+            this.txtTen.Name = "txtTen";
+            this.txtTen.Location = new System.Drawing.Point(110, 70);
+            this.txtTen.Size = new System.Drawing.Size(165, 20);
+            this.txtTen.TabIndex = 5;
+            this.txtTen.MaxLength = 100;
+            this.lblGT.Name = "lblGT";
+            this.lblGT.Location = new System.Drawing.Point(12, 113);
+            this.lblGT.Size = new System.Drawing.Size(95, 20);
+            this.lblGT.TabIndex = 6;
+            this.lblGT.Text = "Giới tính";
+            this.radNam.Name = "radNam";
+            this.radNam.Location = new System.Drawing.Point(110, 110);
+            this.radNam.Size = new System.Drawing.Size(60, 22);
+            this.radNam.TabIndex = 7;
+            this.radNam.Text = "Nam";
+            this.radNu.Name = "radNu";
+            this.radNu.Location = new System.Drawing.Point(180, 110);
+            this.radNu.Size = new System.Drawing.Size(60, 22);
+            this.radNu.TabIndex = 8;
+            this.radNu.Text = "Nữ";
+            this.radNu.Checked = true;
+            this.lblQG.Name = "lblQG";
+            this.lblQG.Location = new System.Drawing.Point(12, 153);
+            this.lblQG.Size = new System.Drawing.Size(95, 20);
+            this.lblQG.TabIndex = 9;
+            this.lblQG.Text = "Quốc gia";
+            this.cboQG.Name = "cboQG";
+            this.cboQG.Location = new System.Drawing.Point(110, 150);
+            this.cboQG.Size = new System.Drawing.Size(165, 21);
+            this.cboQG.TabIndex = 10;
+            this.cboQG.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.btnCapNhat.Name = "btnCapNhat";
+            this.btnCapNhat.Location = new System.Drawing.Point(30, 200);
+            this.btnCapNhat.Size = new System.Drawing.Size(95, 28);
+            this.btnCapNhat.TabIndex = 11;
+            this.btnCapNhat.Text = "Cập nhật";
+            this.btnCapNhat.Click += new System.EventHandler(this.btnCapNhat_Click);
+            this.btnXoa.Name = "btnXoa";
+            this.btnXoa.Location = new System.Drawing.Point(155, 200);
+            this.btnXoa.Size = new System.Drawing.Size(95, 28);
+            this.btnXoa.TabIndex = 12;
+            this.btnXoa.Text = "Xóa";
+            this.btnXoa.Click += new System.EventHandler(this.btnXoa_Click);
+            this.dgvVDV.Name = "dgvVDV";
+            this.dgvVDV.Location = new System.Drawing.Point(315, 62);
+            this.dgvVDV.Size = new System.Drawing.Size(493, 283);
+            this.dgvVDV.TabIndex = 13;
+            this.dgvVDV.ReadOnly = true;
+            this.dgvVDV.AllowUserToAddRows = false;
+            this.dgvVDV.AllowUserToDeleteRows = false;
+            this.dgvVDV.MultiSelect = false;
+            this.dgvVDV.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvVDV.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvVDV.Anchor = ((System.Windows.Forms.AnchorStyles)(System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right));
+             this.Controls.Add(this.lblTieuDe);
+            this.Controls.Add(this.grpTT);
+            this.grpTT.Controls.Add(this.lblMa);
+            this.grpTT.Controls.Add(this.txtMa);
+            this.grpTT.Controls.Add(this.lblTen);
+            this.grpTT.Controls.Add(this.txtTen);
+            this.grpTT.Controls.Add(this.lblGT);
+            this.grpTT.Controls.Add(this.radNam);
+            this.grpTT.Controls.Add(this.radNu);
+            this.grpTT.Controls.Add(this.lblQG);
+            this.grpTT.Controls.Add(this.cboQG);
+            this.grpTT.Controls.Add(this.btnCapNhat);
+            this.grpTT.Controls.Add(this.btnXoa);
+            this.Controls.Add(this.dgvVDV);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(820, 360);
+            this.Name = "FrmVDV";
+            this.Text = "Quản lý vận động viên";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Load += new System.EventHandler(this.FrmVDV_Load);
+            this.ResumeLayout(false);
+            this.PerformLayout();
+        }
+
+        private System.Windows.Forms.Label lblTieuDe;
+        private System.Windows.Forms.GroupBox grpTT;
+        private System.Windows.Forms.Label lblMa;
+        private System.Windows.Forms.TextBox txtMa;
+        private System.Windows.Forms.Label lblTen;
+        private System.Windows.Forms.TextBox txtTen;
+        private System.Windows.Forms.Label lblGT;
+        private System.Windows.Forms.RadioButton radNam;
+        private System.Windows.Forms.RadioButton radNu;
+        private System.Windows.Forms.Label lblQG;
+        private System.Windows.Forms.ComboBox cboQG;
+        private System.Windows.Forms.Button btnCapNhat;
+        private System.Windows.Forms.Button btnXoa;
+        private System.Windows.Forms.DataGridView dgvVDV;
+    }
+}

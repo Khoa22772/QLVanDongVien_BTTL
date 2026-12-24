@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="QLVanDongVien.csproj">
+    <Platform Project="x86" />
+  </Project>
+</Solution>

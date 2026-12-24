@@ -1,0 +1,6 @@
+USE QLVanDongVien;
+DELETE FROM HuyChuong;
+DELETE FROM VanDongVien;
+DELETE FROM NoiDungThiDau;
+DBCC CHECKIDENT ('HuyChuong', RESEED, 0);
+DBCC CHECKIDENT ('NoiDungThiDau', RESEED, 0);
